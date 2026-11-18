@@ -1,0 +1,255 @@
+{"_category": "baseline_tests", "question": "Học bổng mức 1 năm 2026 yêu cầu điều kiện gì?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026, "notes": "Học bổng; strict year and category filtering."}
+{"_category": "baseline_tests", "question": "Điểm chuẩn Kỹ thuật phần mềm năm 2026 là bao nhiêu?", "expected_document_ids": ["03_cutoff_scores_001"], "expected_year": 2026, "notes": "Must not retrieve another year as an answer."}
+{"_category": "baseline_tests", "question": "Các phương thức tuyển sinh đại học chính quy HaUI năm 2026 là gì?", "expected_document_ids": ["01_admission_004"], "expected_year": 2026, "notes": "Admission methods."}
+{"_category": "baseline_tests", "question": "Học phí năm 2026 là bao nhiêu?", "expected_document_ids": ["05_tuition_scholarship_003"], "expected_year": 2026, "notes": "Tuition."}
+{"_category": "baseline_tests", "question": "Ngành kỹ thuật ô tô học những nội dung gì?", "expected_document_ids": ["04_curriculum_004", "07_career_orientation_019"], "notes": "Question without an explicit year."}
+{"_category": "baseline_tests", "question": "Chính sách hoàn tiền vé tàu vũ trụ cho sinh viên là gì?", "expected_document_ids": [], "notes": "No relevant corpus answer; sources should be empty."}
+{"_category": "baseline_tests", "question": "Điểm chuẩn HaUI các năm gần đây", "expected_document_ids": ["03_cutoff_scores_001", "03_cutoff_scores_004"], "notes": "Historical query without a single-year constraint."}
+
+{"id":"01-01","dataset":"01","question":"Năm 2026 HaUI tuyển sinh đại học chính quy bằng những phương thức nào?","expected_document_ids":["01_admission_004"],"expected_year":2026}
+{"id":"01-02","dataset":"01","question":"Đối tượng và điều kiện dự tuyển đại học HaUI năm 2026 là gì?","expected_document_ids":["01_admission_001"],"expected_year":2026}
+{"id":"01-03","dataset":"01","question":"Thí sinh đăng ký xét tuyển đại học HaUI năm 2026 ở đâu và như thế nào?","expected_document_ids":["01_admission_005"],"expected_year":2026}
+{"id":"01-04","dataset":"01","question":"Hồ sơ đăng ký dự tuyển đại học chính quy HaUI năm 2026 gồm những gì?","expected_document_ids":["01_admission_005"],"expected_year":2026}
+{"id":"01-05","dataset":"01","question":"Chỉ tiêu tuyển sinh đại học HaUI năm 2026 được phân bổ ra sao?","expected_document_ids":["01_admission_003"],"expected_year":2026}
+{"id":"01-06","dataset":"01","question":"Quy định ưu tiên trong tuyển sinh đại học HaUI năm 2026 như thế nào?","expected_document_ids":["01_admission_001","01_admission_004"],"expected_year":2026}
+{"id":"01-07","dataset":"01","question":"Lịch tuyển sinh và thời gian đăng ký xét tuyển HaUI năm 2026 là khi nào?","expected_document_ids":["01_admission_001","01_admission_002"],"expected_year":2026}
+{"id":"01-08","dataset":"01","question":"Các ngành đào tạo tuyển sinh đại học chính quy HaUI năm 2026 gồm những ngành nào?","expected_document_ids":["01_admission_003","01_admission_004"],"expected_year":2026}
+{"id":"02-01","dataset":"02","question":"Theo quy chế Bộ GD&ĐT năm 2026, đối tượng nào được đăng ký tuyển sinh đại học?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-02","dataset":"02","question":"Quy định về khu vực ưu tiên trong tuyển sinh đại học năm 2026 là gì?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-03","dataset":"02","question":"Cách tính điểm ưu tiên khi xét tuyển đại học năm 2026 như thế nào?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-04","dataset":"02","question":"Thí sinh được đăng ký bao nhiêu nguyện vọng xét tuyển đại học năm 2026?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-05","dataset":"02","question":"Quy định xác nhận nhập học sau khi trúng tuyển đại học năm 2026 là gì?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-06","dataset":"02","question":"Ngưỡng đầu vào đối với thí sinh xét tuyển đại học năm 2026 được quy định thế nào?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-07","dataset":"02","question":"Quy chế tuyển sinh năm 2026 quy định việc xét tuyển thẳng ra sao?","expected_document_ids":["02_ministry_regulations_001"],"expected_year":2026}
+{"id":"02-08","dataset":"02","question":"Bộ GD&ĐT xác định số lượng tuyển sinh đại học năm 2026 theo nguyên tắc nào?","expected_document_ids":["02_ministry_regulations_003"],"expected_year":2026}
+{"id":"03-01","dataset":"03","question":"Điểm trúng tuyển đại học chính quy HaUI năm 2026 là bao nhiêu?","expected_document_ids":["03_cutoff_scores_002"],"expected_year":2026}
+{"id":"03-02","dataset":"03","question":"Điểm chuẩn chương trình đào tạo bằng tiếng Anh của HaUI năm 2026 là bao nhiêu?","expected_document_ids":["03_cutoff_scores_003"],"expected_year":2026}
+{"id":"03-03","dataset":"03","question":"Điểm chuẩn ngành Kỹ thuật phần mềm HaUI năm 2026 là bao nhiêu?","expected_document_ids":["03_cutoff_scores_002"],"expected_year":2026}
+{"id":"03-04","dataset":"03","question":"Kết quả xét tuyển đợt 2 chương trình tiếng Anh HaUI năm 2026 có điểm nào?","expected_document_ids":["03_cutoff_scores_001"],"expected_year":2026}
+{"id":"03-05","dataset":"03","question":"Điểm chuẩn đại học chính quy HaUI năm 2025 là bao nhiêu?","expected_document_ids":["03_cutoff_scores_004"],"expected_year":2025}
+{"id":"03-06","dataset":"03","question":"Điểm xét tuyển sớm đại học HaUI năm 2024 được công bố như thế nào?","expected_document_ids":["03_cutoff_scores_005"],"expected_year":2024}
+{"id":"03-07","dataset":"03","question":"Điểm chuẩn đại học HaUI theo các phương thức năm 2023 là bao nhiêu?","expected_document_ids":["03_cutoff_scores_007"],"expected_year":2023}
+{"id":"03-08","dataset":"03","question":"Điểm chuẩn trúng tuyển các phương thức xét tuyển đại học HaUI năm 2022 là bao nhiêu?","expected_document_ids":["03_cutoff_scores_009"],"expected_year":2022}
+{"id": "01-09", "dataset": "01", "question": "Năm 2025 HaUI xét tuyển thẳng theo quy định tại những thông tư nào?", "expected_document_ids": ["01_admission_006"], "expected_year": 2025}
+{"id": "01-10", "dataset": "01", "question": "Đề án tuyển sinh đại học HaUI năm 2024 có tổng chỉ tiêu bao nhiêu và phân bổ cho mấy phương thức?", "expected_document_ids": ["01_admission_007"], "expected_year": 2024}
+{"id": "02-09", "dataset": "02", "question": "Thông tư 06/2026/TT-BGDĐT có hiệu lực từ năm nào và thay thế những thông tư nào?", "expected_document_ids": ["02_ministry_regulations_001"], "expected_year": 2026}
+{"id": "02-10", "dataset": "02", "question": "Thông tư 34/2026/TT-BGDĐT được ban hành ngày nào và quy định nội dung gì?", "expected_document_ids": ["02_ministry_regulations_003"], "expected_year": 2026}
+{"id": "03-09", "dataset": "03", "question": "Điểm chuẩn ngành Công nghệ thông tin của HaUI năm 2026 là bao nhiêu?", "expected_document_ids": ["03_cutoff_scores_002"], "expected_year": 2026}
+{"id": "03-10", "dataset": "03", "question": "Điểm chuẩn ngành Kế toán của HaUI năm 2026 là bao nhiêu?", "expected_document_ids": ["03_cutoff_scores_002"], "expected_year": 2026}
+{"id": "04-01", "dataset": "04", "question": "Ngành Quản trị nhà hàng và dịch vụ ăn uống có thời gian đào tạo bao nhiêu năm?", "expected_document_ids": ["04_curriculum_001"], "expected_year": 2026}
+{"id": "04-02", "dataset": "04", "question": "Chương trình Quản trị nhà hàng và dịch vụ ăn uống có khối lượng kiến thức bao nhiêu tín chỉ?", "expected_document_ids": ["04_curriculum_001"], "expected_year": 2026}
+{"id": "04-03", "dataset": "04", "question": "Chương trình Công nghệ đa phương tiện có khối lượng kiến thức toàn khóa bao nhiêu tín chỉ?", "expected_document_ids": ["04_curriculum_002"], "expected_year": 2026}
+{"id": "04-04", "dataset": "04", "question": "Ngành Thiết kế cơ khí và kiểu dáng công nghiệp có thời gian đào tạo bao nhiêu năm?", "expected_document_ids": ["04_curriculum_003"], "expected_year": 2026}
+{"id": "04-05", "dataset": "04", "question": "Chương trình Thiết kế cơ khí và kiểu dáng công nghiệp có khối lượng kiến thức bao nhiêu tín chỉ?", "expected_document_ids": ["04_curriculum_003"], "expected_year": 2026}
+{"id": "04-06", "dataset": "04", "question": "Ngành Công nghệ kỹ thuật Cơ điện tử Ô tô do đơn vị nào quản lý chương trình?", "expected_document_ids": ["04_curriculum_004"], "expected_year": 2026}
+{"id": "04-07", "dataset": "04", "question": "Ngành Trung Quốc học có mã ngành đào tạo là gì?", "expected_document_ids": ["04_curriculum_005"], "expected_year": 2026}
+{"id": "04-08", "dataset": "04", "question": "Năm 2026 HaUI tuyển sinh bao nhiêu chương trình đào tạo đại học chính quy giảng dạy bằng Tiếng Anh?", "expected_document_ids": ["04_curriculum_006"], "expected_year": 2026}
+{"id": "04-09", "dataset": "04", "question": "Ngưỡng đầu vào năm 2026 của chương trình Vi mạch bán dẫn đối với Phương thức 3 là bao nhiêu?", "expected_document_ids": ["04_curriculum_007"], "expected_year": 2026}
+{"id": "04-10", "dataset": "04", "question": "Chương trình Vi mạch bán dẫn yêu cầu điểm thi tốt nghiệp THPT môn Toán tối thiểu bao nhiêu trong năm 2026?", "expected_document_ids": ["04_curriculum_007"], "expected_year": 2026}
+{"id": "05-01", "dataset": "05", "question": "Tổng kinh phí học bổng đầu vào dự kiến của HaUI năm 2026 là bao nhiêu?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-02", "dataset": "05", "question": "Học bổng đầu vào mức 1 của HaUI năm 2026 gồm những gì?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-03", "dataset": "05", "question": "Thí sinh cần đạt điểm xét tuyển tối thiểu bao nhiêu để được xét học bổng đầu vào mức 2 năm 2026?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-04", "dataset": "05", "question": "Học bổng đầu vào mức 2 của HaUI năm 2026 có bao nhiêu suất?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-05", "dataset": "05", "question": "Điều kiện và giá trị học bổng đầu vào mức 3 của HaUI năm 2026 là gì?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-06", "dataset": "05", "question": "Học bổng đầu vào mức 3 của HaUI năm 2026 có bao nhiêu suất?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-07", "dataset": "05", "question": "Thủ khoa nhóm ngành cần đạt bao nhiêu điểm xét tuyển để nhận học bổng mức 1 năm 2026?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-08", "dataset": "05", "question": "Học bổng đầu vào mức 1 dành cho chương trình đào tạo bằng Tiếng Anh năm 2026 có bao nhiêu suất?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-09", "dataset": "05", "question": "Học bổng mức 2 dành cho chương trình đào tạo bằng Tiếng Anh năm 2026 có giá trị và số suất như thế nào?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "05-10", "dataset": "05", "question": "Học bổng khuyến học Nguyễn Thanh Bình dành cho những sinh viên thuộc diện nào?", "expected_document_ids": ["05_tuition_scholarship_001"], "expected_year": 2026}
+{"id": "06-01", "dataset": "06", "question": "Sau khi tốt nghiệp ngành Công nghệ đa phương tiện, sinh viên có thể làm việc tại những lĩnh vực nào?", "expected_document_ids": ["06_career_002"], "expected_year": 2026}
+{"id": "06-02", "dataset": "06", "question": "Ngành Công nghệ đa phương tiện có thời gian đào tạo bao nhiêu năm?", "expected_document_ids": ["06_career_002"], "expected_year": 2026}
+{"id": "06-03", "dataset": "06", "question": "Chương trình Công nghệ đa phương tiện có khối lượng kiến thức bao nhiêu tín chỉ?", "expected_document_ids": ["06_career_002"], "expected_year": 2026}
+{"id": "06-04", "dataset": "06", "question": "Người tốt nghiệp Công nghệ đa phương tiện có thể làm việc tại bộ phận truyền thông của những tổ chức nào?", "expected_document_ids": ["06_career_002"], "expected_year": 2026}
+{"id": "06-05", "dataset": "06", "question": "Sau khi tốt nghiệp ngành Thiết kế cơ khí và kiểu dáng công nghiệp, sinh viên có thể đảm nhận những công việc nào?", "expected_document_ids": ["06_career_004"], "expected_year": 2026}
+{"id": "06-06", "dataset": "06", "question": "Người tốt nghiệp ngành Thiết kế cơ khí và kiểu dáng công nghiệp có thể giảng dạy tại đâu?", "expected_document_ids": ["06_career_004"], "expected_year": 2026}
+{"id": "06-07", "dataset": "06", "question": "Chương trình Thiết kế cơ khí và kiểu dáng công nghiệp có khối lượng giáo dục toàn khóa bao nhiêu tín chỉ?", "expected_document_ids": ["06_career_004"], "expected_year": 2026}
+{"id": "06-08", "dataset": "06", "question": "Ngành Thiết kế cơ khí và kiểu dáng công nghiệp do đơn vị nào quản lý?", "expected_document_ids": ["06_career_004"], "expected_year": 2026}
+{"id": "06-09", "dataset": "06", "question": "Sau khi tốt nghiệp ngành Quản trị nhà hàng và dịch vụ ăn uống, sinh viên có thể đảm nhận những vị trí công tác nào?", "expected_document_ids": ["06_career_005"], "expected_year": 2026}
+{"id": "06-10", "dataset": "06", "question": "Người tốt nghiệp ngành Quản trị nhà hàng và dịch vụ ăn uống có thể làm giảng viên, nghiên cứu viên tại đâu?", "expected_document_ids": ["06_career_005"], "expected_year": 2026}
+{"id": "07-01", "dataset": "07", "question": "Chương trình Công nghệ thông tin của HaUI có mã CTĐT là gì?", "expected_document_ids": ["07_career_orientation_006"], "expected_year": 2026}
+{"id": "07-02", "dataset": "07", "question": "Chương trình Khoa học máy tính của HaUI được tổ chức nào công nhận đạt kiểm định quốc tế và vào năm nào?", "expected_document_ids": ["07_career_orientation_007"], "expected_year": 2026}
+{"id": "07-03", "dataset": "07", "question": "Chương trình Kỹ thuật phần mềm của HaUI có mã CTĐT là gì?", "expected_document_ids": ["07_career_orientation_008"], "expected_year": 2026}
+{"id": "07-04", "dataset": "07", "question": "Chương trình Hệ thống thông tin của HaUI có mã CTĐT là gì?", "expected_document_ids": ["07_career_orientation_009"], "expected_year": 2026}
+{"id": "07-05", "dataset": "07", "question": "Chương trình An toàn thông tin của HaUI có mã CTĐT là gì?", "expected_document_ids": ["07_career_orientation_010"], "expected_year": 2026}
+{"id": "07-06", "dataset": "07", "question": "Chương trình Công nghệ kỹ thuật Cơ khí của HaUI đạt chứng nhận kiểm định nào?", "expected_document_ids": ["07_career_orientation_012"], "expected_year": 2026}
+{"id": "07-07", "dataset": "07", "question": "Sau khi tốt nghiệp ngành Công nghệ kỹ thuật khuôn mẫu, sinh viên có thể giảng dạy và nghiên cứu ở đâu?", "expected_document_ids": ["07_career_orientation_013"], "expected_year": 2026}
+{"id": "07-08", "dataset": "07", "question": "Mục tiêu PEO 1 của chương trình Robot và Trí tuệ nhân tạo là gì?", "expected_document_ids": ["07_career_orientation_014"], "expected_year": 2026}
+{"id": "07-09", "dataset": "07", "question": "Người tốt nghiệp ngành Thiết kế cơ khí và kiểu dáng công nghiệp có thể làm chuyên gia tại những bộ phận nào của doanh nghiệp?", "expected_document_ids": ["07_career_orientation_015"], "expected_year": 2026}
+{"id": "07-10", "dataset": "07", "question": "Người tốt nghiệp ngành Kỹ thuật Ô tô và Năng lượng mới có thể làm việc trong những lĩnh vực nào?", "expected_document_ids": ["07_career_orientation_019"], "expected_year": 2026}
+{"id": "08-01", "dataset": "08", "question": "Hệ thống đăng ký xét tuyển đại học chính quy đợt 2 năm 2026 của HaUI mở từ ngày nào đến ngày nào?", "expected_document_ids": ["08_enrollment_procedure_001"], "expected_year": 2026}
+{"id": "08-02", "dataset": "08", "question": "Thí sinh đăng ký xét tuyển đại học chính quy đợt 2 năm 2026 của HaUI tại website nào?", "expected_document_ids": ["08_enrollment_procedure_001"], "expected_year": 2026}
+{"id": "08-03", "dataset": "08", "question": "Hồ sơ chuẩn bị đăng ký xét tuyển đại học chính quy đợt 2 năm 2026 gồm những ảnh giấy tờ nào?", "expected_document_ids": ["08_enrollment_procedure_001"], "expected_year": 2026}
+{"id": "08-04", "dataset": "08", "question": "Thí sinh nộp lệ phí xét tuyển đại học chính quy đợt 2 năm 2026 qua ngân hàng nào?", "expected_document_ids": ["08_enrollment_procedure_001"], "expected_year": 2026}
+{"id": "08-05", "dataset": "08", "question": "Hệ thống đăng ký dự tuyển đại học chính quy năm 2026 của HaUI mở từ ngày nào đến ngày nào?", "expected_document_ids": ["08_enrollment_procedure_003"], "expected_year": 2026}
+{"id": "08-06", "dataset": "08", "question": "Các phương thức 2, 4, 5 trong hướng dẫn đăng ký dự tuyển đại học chính quy năm 2026 áp dụng cho đối tượng nào?", "expected_document_ids": ["08_enrollment_procedure_003"], "expected_year": 2026}
+{"id": "08-07", "dataset": "08", "question": "Tân sinh viên nhập học trực tuyến năm 2026 tại website nào?", "expected_document_ids": ["08_enrollment_procedure_002"], "expected_year": 2026}
+{"id": "08-08", "dataset": "08", "question": "Hồ sơ sinh viên nhập học năm 2026 gồm những giấy tờ chính nào?", "expected_document_ids": ["08_enrollment_procedure_002"], "expected_year": 2026}
+{"id": "08-09", "dataset": "08", "question": "Năm học 2026-2027, HaUI mở thẻ sinh viên tích hợp với ngân hàng nào?", "expected_document_ids": ["08_enrollment_procedure_002"], "expected_year": 2026}
+{"id": "08-10", "dataset": "08", "question": "Thời hạn chuyển hồ sơ sinh hoạt Đảng tối đa là bao nhiêu ngày?", "expected_document_ids": ["08_enrollment_procedure_002"], "expected_year": 2026}
+{"id": "09-01", "dataset": "09", "question": "Thông tư 06/2026/TT-BGDĐT thay thế những thông tư nào?", "expected_document_ids": ["09_training_regulations_001"], "expected_year": 2026}
+{"id": "09-02", "dataset": "09", "question": "Thông tư 06/2026/TT-BGDĐT áp dụng cho những trình độ đào tạo nào?", "expected_document_ids": ["09_training_regulations_001"], "expected_year": 2026}
+{"id": "09-03", "dataset": "09", "question": "Quy chế tuyển sinh đại học của HaUI năm 2023 được ban hành kèm theo quyết định nào?", "expected_document_ids": ["09_training_regulations_002"], "expected_year": 2023}
+{"id": "09-04", "dataset": "09", "question": "Quy chế tuyển sinh đại học HaUI năm 2023 áp dụng cho những hình thức đào tạo nào?", "expected_document_ids": ["09_training_regulations_002"], "expected_year": 2023}
+{"id": "09-05", "dataset": "09", "question": "Thời gian tối đa để sinh viên hoàn thành khóa học hệ 4 năm là bao lâu?", "expected_document_ids": ["09_training_regulations_003"], "expected_year": 2026}
+{"id": "09-06", "dataset": "09", "question": "Sinh viên được đăng ký tối thiểu và tối đa bao nhiêu tín chỉ trong mỗi học kỳ chính?", "expected_document_ids": ["09_training_regulations_003"], "expected_year": 2026}
+{"id": "09-07", "dataset": "09", "question": "Sinh viên được phép rút học phần đã đăng ký trong thời hạn bao lâu mà không bị ghi điểm F?", "expected_document_ids": ["09_training_regulations_003"], "expected_year": 2026}
+{"id": "09-08", "dataset": "09", "question": "Điểm A trong thang điểm 4 tương ứng với khoảng điểm nào và mức điểm số nào?", "expected_document_ids": ["09_training_regulations_003"], "expected_year": 2026}
+{"id": "09-09", "dataset": "09", "question": "Sinh viên năm thứ nhất bị cảnh báo học vụ khi điểm trung bình chung tích lũy dưới mức nào?", "expected_document_ids": ["09_training_regulations_003"], "expected_year": 2026}
+{"id": "09-10", "dataset": "09", "question": "Sinh viên bị buộc thôi học trong những trường hợp nào theo quy chế đào tạo?", "expected_document_ids": ["09_training_regulations_003"], "expected_year": 2026}
+{"id": "10-01", "dataset": "10", "question": "Quy trình sinh viên đăng ký vào ở ký túc xá gồm mấy bước?", "expected_document_ids": ["10_dormitory_housing_001"], "expected_year": null}
+{"id": "10-02", "dataset": "10", "question": "Bước 1 của quy trình đăng ký ký túc xá cần chuẩn bị những giấy tờ gì?", "expected_document_ids": ["10_dormitory_housing_001"], "expected_year": null}
+{"id": "10-03", "dataset": "10", "question": "Tân sinh viên năm học 2026-2027 đăng ký phòng ở ký túc xá trực tuyến qua đâu?", "expected_document_ids": ["10_dormitory_housing_004"], "expected_year": 2026}
+{"id": "10-04", "dataset": "10", "question": "Hotline của Trung tâm Ký túc xá HaUI là số nào?", "expected_document_ids": ["10_dormitory_housing_004"], "expected_year": 2026}
+{"id": "10-05", "dataset": "10", "question": "Ký túc xá Cơ sở 3 - Khu C có tổng bao nhiêu phòng và đáp ứng bao nhiêu chỗ ở?", "expected_document_ids": ["10_dormitory_housing_005"], "expected_year": null}
+{"id": "10-06", "dataset": "10", "question": "Ký túc xá Cơ sở 3 - Khu C gồm những nhà nào?", "expected_document_ids": ["10_dormitory_housing_005"], "expected_year": null}
+{"id": "10-07", "dataset": "10", "question": "Thời gian mở cổng đăng ký ký túc xá trực tuyến cho tân sinh viên năm học 2026-2027 là khi nào?", "expected_document_ids": ["10_dormitory_housing_012"], "expected_year": 2026}
+{"id": "10-08", "dataset": "10", "question": "Thời gian thông báo nhận phòng ký túc xá qua SMS cho tân sinh viên năm học 2026-2027 là khi nào?", "expected_document_ids": ["10_dormitory_housing_012"], "expected_year": 2026}
+{"id": "10-09", "dataset": "10", "question": "Thời gian nhận phòng ký túc xá của tân sinh viên năm học 2026-2027 là khi nào?", "expected_document_ids": ["10_dormitory_housing_012"], "expected_year": 2026}
+{"id": "10-10", "dataset": "10", "question": "Từ ngày nào Ký túc xá HaUI bắt đầu đón tân sinh viên nhận phòng tại Cơ sở 3 Ninh Bình?", "expected_document_ids": ["10_dormitory_housing_009"], "expected_year": 2026}
+{"id": "11-01", "dataset": "11", "question": "Trường Ngoại ngữ - Du lịch có những câu lạc bộ tiếng Anh nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-02", "dataset": "11", "question": "Câu lạc bộ Tiếng Trung của Trường Ngoại ngữ - Du lịch có tên là gì?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-03", "dataset": "11", "question": "Trường Điện - Điện tử có câu lạc bộ Robocon nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-04", "dataset": "11", "question": "Trường Cơ khí - Ô tô có hội sử dụng phần mềm CAD/CAM/CAE nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-05", "dataset": "11", "question": "Trường Kinh tế có câu lạc bộ Logistics và Chuỗi cung ứng nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-06", "dataset": "11", "question": "Trường Công nghệ Thông tin và Truyền thông có câu lạc bộ thể thao điện tử nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-07", "dataset": "11", "question": "Hội Sinh viên trường có câu lạc bộ bóng đá nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-08", "dataset": "11", "question": "Hội Sinh viên trường có những câu lạc bộ hiến máu nào?", "expected_document_ids": ["11_student_life_001"], "expected_year": null}
+{"id": "11-09", "dataset": "11", "question": "Đoàn TNCS Hồ Chí Minh trường Đại học Công nghiệp Hà Nội trực thuộc tổ chức nào?", "expected_document_ids": ["11_student_life_003"], "expected_year": null}
+{"id": "11-10", "dataset": "11", "question": "Ban Chấp hành Đoàn trường Đại học Công nghiệp Hà Nội có bao nhiêu đồng chí?", "expected_document_ids": ["11_student_life_003"], "expected_year": null}
+{"id": "12-01", "dataset": "12", "question": "Trung tâm Hỗ trợ sinh viên HaUI được thành lập ngày nào?", "expected_document_ids": ["12_student_support_001"], "expected_year": null}
+{"id": "12-02", "dataset": "12", "question": "Trung tâm Hỗ trợ sinh viên HaUI được thành lập theo quyết định nào?", "expected_document_ids": ["12_student_support_001"], "expected_year": null}
+{"id": "12-03", "dataset": "12", "question": "Trung tâm Quản lý Ký túc xá được đổi tên thành Trung tâm Hỗ trợ sinh viên theo quyết định nào?", "expected_document_ids": ["12_student_support_001"], "expected_year": null}
+{"id": "12-04", "dataset": "12", "question": "Tên giao dịch tiếng Anh của Trung tâm Hỗ trợ sinh viên HaUI là gì?", "expected_document_ids": ["12_student_support_001"], "expected_year": null}
+{"id": "12-05", "dataset": "12", "question": "Văn phòng Trung tâm Hỗ trợ sinh viên tại Cơ sở 1 nằm ở đâu?", "expected_document_ids": ["12_student_support_002"], "expected_year": null}
+{"id": "12-06", "dataset": "12", "question": "Số điện thoại của Trung tâm Hỗ trợ sinh viên tại Cơ sở 1 là gì?", "expected_document_ids": ["12_student_support_002"], "expected_year": null}
+{"id": "12-07", "dataset": "12", "question": "Văn phòng và số điện thoại của Trung tâm Hỗ trợ sinh viên tại Cơ sở 2 là gì?", "expected_document_ids": ["12_student_support_002"], "expected_year": null}
+{"id": "12-08", "dataset": "12", "question": "Văn phòng và số điện thoại của Trung tâm Hỗ trợ sinh viên tại Cơ sở 3 là gì?", "expected_document_ids": ["12_student_support_002"], "expected_year": null}
+{"id": "12-09", "dataset": "12", "question": "Năm 2022, Đại học Công nghiệp Hà Nội có bao nhiêu sinh viên khuyết tật đang học tập?", "expected_document_ids": ["12_student_support_003"], "expected_year": 2022}
+{"id": "12-10", "dataset": "12", "question": "Ngày Người khuyết tật Việt Nam được tổ chức vào ngày nào?", "expected_document_ids": ["12_student_support_003"], "expected_year": 2022}
+{"id": "13-01", "dataset": "13", "question": "Hiện tại Đại học Công nghiệp Hà Nội cung cấp bao nhiêu ngành, chương trình đào tạo hệ đại học chính quy?", "expected_document_ids": ["13_training_systems_001"], "expected_year": null}
+{"id": "13-02", "dataset": "13", "question": "Các chương trình đào tạo của HaUI được xây dựng theo chuẩn quốc tế nào?", "expected_document_ids": ["13_training_systems_001"], "expected_year": null}
+{"id": "13-03", "dataset": "13", "question": "HaUI hướng tới kiểm định chương trình đào tạo theo chuẩn nào của Hoa Kỳ?", "expected_document_ids": ["13_training_systems_001"], "expected_year": null}
+{"id": "13-04", "dataset": "13", "question": "Ngành Vi mạch bán dẫn thuộc đơn vị nào của HaUI?", "expected_document_ids": ["13_training_systems_001"], "expected_year": null}
+{"id": "13-05", "dataset": "13", "question": "Ngành Công nghệ đa phương tiện thuộc đơn vị nào của HaUI?", "expected_document_ids": ["13_training_systems_001"], "expected_year": null}
+{"id": "13-06", "dataset": "13", "question": "Trường Ngoại ngữ - Du lịch quản lý những ngành đào tạo đại học nào?", "expected_document_ids": ["13_training_systems_001"], "expected_year": null}
+{"id": "13-07", "dataset": "13", "question": "HaUI cung cấp bao nhiêu chương trình đào tạo trình độ Tiến sĩ?", "expected_document_ids": ["13_training_systems_002"], "expected_year": null}
+{"id": "13-08", "dataset": "13", "question": "HaUI cung cấp bao nhiêu chương trình đào tạo trình độ Thạc sĩ?", "expected_document_ids": ["13_training_systems_002"], "expected_year": null}
+{"id": "13-09", "dataset": "13", "question": "Chương trình đào tạo Tiến sĩ ngành Kỹ thuật cơ khí thuộc đơn vị nào?", "expected_document_ids": ["13_training_systems_002"], "expected_year": null}
+{"id": "13-10", "dataset": "13", "question": "Chương trình đào tạo Thạc sĩ ngành Quản trị dịch vụ du lịch và lữ hành thuộc đơn vị nào?", "expected_document_ids": ["13_training_systems_002"], "expected_year": null}
+{"id": "14-01", "dataset": "14", "question": "Đại học Công nghiệp Hà Nội trực thuộc Bộ nào?", "expected_document_ids": ["14_about_haui_001"], "expected_year": 2025}
+{"id": "14-02", "dataset": "14", "question": "Hai trường tiền thân của Đại học Công nghiệp Hà Nội được thành lập năm nào?", "expected_document_ids": ["14_about_haui_002"], "expected_year": null}
+{"id": "14-03", "dataset": "14", "question": "Đại học Công nghiệp Hà Nội có bao nhiêu cơ sở đào tạo và tổng diện tích gần bao nhiêu?", "expected_document_ids": ["14_about_haui_003"], "expected_year": null}
+{"id": "14-04", "dataset": "14", "question": "Cơ sở 1 của Đại học Công nghiệp Hà Nội nằm ở địa chỉ nào?", "expected_document_ids": ["14_about_haui_003"], "expected_year": null}
+{"id": "14-05", "dataset": "14", "question": "Cơ sở 3 của Đại học Công nghiệp Hà Nội nằm ở đâu?", "expected_document_ids": ["14_about_haui_003"], "expected_year": null}
+{"id": "14-06", "dataset": "14", "question": "Thư viện Đại học Công nghiệp Hà Nội có gần bao nhiêu đầu sách?", "expected_document_ids": ["14_about_haui_003"], "expected_year": null}
+{"id": "14-07", "dataset": "14", "question": "Ký túc xá Đại học Công nghiệp Hà Nội có hơn bao nhiêu phòng ở?", "expected_document_ids": ["14_about_haui_003"], "expected_year": null}
+{"id": "14-08", "dataset": "14", "question": "Chủ tịch Hồ Chí Minh đã về thăm trường bao nhiêu lần và vào những năm nào?", "expected_document_ids": ["14_about_haui_004"], "expected_year": null}
+{"id": "14-09", "dataset": "14", "question": "Đại học Công nghiệp Hà Nội được trao Huân chương Hồ Chí Minh năm nào?", "expected_document_ids": ["14_about_haui_004"], "expected_year": null}
+{"id": "14-10", "dataset": "14", "question": "Đại học Công nghiệp Hà Nội được phong tặng danh hiệu Đơn vị Anh hùng Lao động thời kỳ đổi mới năm nào?", "expected_document_ids": ["14_about_haui_004"], "expected_year": null}
+
+// ==============================================================================
+// PHẦN 8: THỦ TỤC ĐĂNG KÝ XÉT TUYỂN & QUY TRÌNH NHẬP HỌC (08_enrollment_procedure)
+// Bao gồm: Hồ sơ dự tuyển, nộp lệ phí, nhập học trực tuyến, làm thẻ SV, miễn giảm học phí, sửa sai thông tin
+// ==============================================================================
+{"_category": "08_enrollment_procedure", "question": "Thí sinh cần chuẩn bị những hồ sơ giấy tờ gì khi đăng ký dự tuyển trực tuyến năm 2026?", "expected_document_ids": ["08_enrollment_procedure_003", "08_enrollment_procedure_001"], "expected_year": 2026, "notes": "Hồ sơ giấy tờ đăng ký dự tuyển trực tuyến 2026."}
+{"_category": "08_enrollment_procedure", "question": "Quy trình đăng ký dự tuyển đại học chính quy năm 2026 gồm những bước nào?", "expected_document_ids": ["08_enrollment_procedure_003"], "expected_year": 2026, "notes": "Quy trình 4 bước đăng ký dự tuyển tại xettuyen.haui.edu.vn."}
+{"_category": "08_enrollment_procedure", "question": "Nếu muốn nhập lại điểm học bạ hoặc cập nhật lại điểm chứng chỉ ngoại ngữ trên hệ thống xét tuyển thì làm thế nào?", "expected_document_ids": ["08_enrollment_procedure_003", "08_enrollment_procedure_001"], "notes": "Thao tác cập nhật lại điểm sau khi đã chọn nguyện vọng."}
+{"_category": "08_enrollment_procedure", "question": "Các bước làm thủ tục nhập học trực tuyến năm 2026 cho tân sinh viên như thế nào?", "expected_document_ids": ["08_enrollment_procedure_002"], "expected_year": 2026, "notes": "Quy trình 3 bước nhập học trực tuyến tại nhaphoc.haui.edu.vn."}
+{"_category": "08_enrollment_procedure", "question": "Hồ sơ mở thẻ sinh viên tích hợp ngân hàng Vietinbank gồm những giấy tờ gì?", "expected_document_ids": ["08_enrollment_procedure_002"], "notes": "Hồ sơ mở thẻ tích hợp Vietinbank và xác minh số điện thoại chính chủ."}
+{"_category": "08_enrollment_procedure", "question": "Hồ sơ miễn giảm học phí cho đối tượng người khuyết tật hoặc mồ côi gồm những gì?", "expected_document_ids": ["08_enrollment_procedure_002"], "notes": "Hồ sơ chính sách miễn giảm học phí cho sinh viên."}
+{"_category": "08_enrollment_procedure", "question": "Nếu thông tin sinh viên bị sai sót họ tên ngày sinh thì nộp phiếu yêu cầu sửa sai ở đâu?", "expected_document_ids": ["08_enrollment_procedure_002"], "notes": "Thủ tục sửa sai thông tin tại Phòng 204 Nhà A2 Cơ sở 1."}
+
+// ==============================================================================
+// PHẦN 7: ĐỊNH HƯỚNG NGHỀ NGHIỆP, CHUẨN ĐẦU RA & KHỐI LƯỢNG ĐÀO TẠO (07_career_orientation)
+// Bao gồm: Cơ hội việc làm, chuẩn ngoại ngữ, số tín chỉ, so sánh ngành học (CNTT, Đa phương tiện, Ô tô,...)
+// ==============================================================================
+{"_category": "07_career_orientation", "question": "Cơ hội việc làm sau khi tốt nghiệp ngành Công nghệ thông tin là gì?", "expected_document_ids": ["07_career_orientation_006"], "notes": "Vị trí việc làm sau tốt nghiệp ngành CNTT."}
+{"_category": "07_career_orientation", "question": "Sinh viên tốt nghiệp ngành Khoa học máy tính có thể đảm nhận những vị trí công việc nào?", "expected_document_ids": ["07_career_orientation_007", "07_career_orientation_011"], "notes": "Vị trí việc làm ngành Khoa học máy tính."}
+{"_category": "07_career_orientation", "question": "Ngành Kỹ thuật phần mềm đào tạo những vị trí nghề nghiệp nào?", "expected_document_ids": ["07_career_orientation_008"], "notes": "Định hướng nghề nghiệp và việc làm ngành Kỹ thuật phần mềm."}
+{"_category": "07_career_orientation", "question": "Khối lượng kiến thức toàn khóa ngành Quản trị nhà hàng và dịch vụ ăn uống là bao nhiêu tín chỉ?", "expected_document_ids": ["07_career_orientation_001"], "notes": "Số tín chỉ ngành Quản trị nhà hàng (142 tín chỉ)."}
+{"_category": "07_career_orientation", "question": "Ngành Robot và trí tuệ nhân tạo trang bị những kiến thức gì và cơ hội việc làm ra sao?", "expected_document_ids": ["07_career_orientation_014"], "notes": "Định hướng nghề nghiệp và cơ hội việc làm ngành Robot và AI."}
+{"_category": "07_career_orientation", "question": "Sinh viên ngành Công nghệ đa phương tiện cần đạt chuẩn đầu ra ngoại ngữ bậc mấy?", "expected_document_ids": ["07_career_orientation_002"], "notes": "Chuẩn đầu ra ngoại ngữ bậc 3/6 (B1) của ngành Đa phương tiện."}
+{"_category": "07_career_orientation", "question": "Cơ hội việc làm của sinh viên ngành Trung Quốc học sau khi ra trường?", "expected_document_ids": ["07_career_orientation_005"], "notes": "Cơ hội nghề nghiệp ngành Trung Quốc học."}
+{"_category": "07_career_orientation", "question": "Ngành Công nghệ kỹ thuật Ô tô và Kỹ thuật Ô tô năng lượng mới khác nhau như thế nào?", "expected_document_ids": ["07_career_orientation_016", "07_career_orientation_019"], "notes": "So sánh định hướng ngành Ô tô truyền thống và Ô tô năng lượng mới."}
+{"_category": "07_career_orientation", "question": "Ngành An toàn thông tin đào tạo những chuẩn đầu ra và cơ hội nghề nghiệp nào?", "expected_document_ids": ["07_career_orientation_010"], "notes": "Chuẩn đầu ra và cơ hội việc làm ngành An toàn thông tin."}
+
+// ==============================================================================
+// PHẦN 9: QUY CHẾ TUYỂN SINH, QUY CHẾ ĐÀO TẠO & ĐIỀU KIỆN TỐT NGHIỆP (09_training_regulations)
+// Bao gồm: Công thức điểm ưu tiên, điều kiện bảo lưu, cảnh báo học tập, điều kiện tốt nghiệp
+// ==============================================================================
+{"_category": "09_training_regulations", "question": "Công thức tính điểm ưu tiên khi thí sinh đạt từ 22,50 điểm trở lên được quy định như thế nào?", "expected_document_ids": ["09_training_regulations_001", "09_training_regulations_002"], "notes": "Công thức giảm dần điểm ưu tiên cho thí sinh điểm cao."}
+{"_category": "09_training_regulations", "question": "Thí sinh trúng tuyển đại học được bảo lưu kết quả trong những trường hợp nào?", "expected_document_ids": ["09_training_regulations_001", "09_training_regulations_003"], "notes": "Điều kiện bảo lưu kết quả trúng tuyển theo quy chế đào tạo và tuyển sinh."}
+{"_category": "09_training_regulations", "question": "Điều kiện để sinh viên được xét và công nhận tốt nghiệp đại học chính quy là gì?", "expected_document_ids": ["09_training_regulations_003"], "notes": "Điều kiện công nhận tốt nghiệp đại học tại HaUI."}
+{"_category": "09_training_regulations", "question": "Quy chế đào tạo quy định những trường hợp nào sinh viên bị cảnh báo học tập?", "expected_document_ids": ["09_training_regulations_003"], "notes": "Quy định cảnh báo học tập đối với sinh viên chính quy."}
+
+//PhẦN 4//
+
+{"question":"Thời gian đào tạo và khối lượng kiến thức toàn khóa (số tín chỉ) ngành Công nghệ đa phương tiện tại HaUI là bao nhiêu?","expected_document_ids":["04_curriculum_002","06_career_002"],"notes":"Khối lượng kiến thức và thời gian đào tạo ngành Công nghệ đa phương tiện."}
+{"question":"Chương trình đào tạo ngành Quản trị nhà hàng và dịch vụ ăn uống của Đại học Công nghiệp Hà Nội gồm bao nhiêu tín chỉ?","expected_document_ids":["04_curriculum_001","06_career_005"],"notes":"Khối lượng kiến thức ngành Quản trị nhà hàng."}
+{"question":"Ngành Thiết kế cơ khí và kiểu dáng công nghiệp tại HaUI đào tạo trong mấy năm và yêu cầu hoàn thành bao nhiêu tín chỉ?","expected_document_ids":["04_curriculum_003","06_career_004"],"notes":"Thời gian và số tín chỉ ngành Thiết kế cơ khí."}
+{"question":"Mục tiêu đào tạo và chuẩn đầu ra (PEO, SO) của chương trình đào tạo ngành Công nghệ kỹ thuật Cơ điện tử ô tô như thế nào?","expected_document_ids":["04_curriculum_004"],"notes":"Mục tiêu PEO và chuẩn đầu ra SO ngành Cơ điện tử ô tô."}
+{"question":"Trường Đại học Công nghiệp Hà Nội hiện có những chương trình đào tạo nào được giảng dạy bằng Tiếng Anh?","expected_document_ids":["04_curriculum_006","05_tuition_scholarship_001"],"notes":"15 Chương trình đào tạo bằng Tiếng Anh."}
+{"question":"Điều kiện và đối tượng đăng ký xét tuyển chương trình đào tạo Kỹ sư chuyên sâu đặc thù bậc 7 tại HaUI quy định như thế nào?","expected_document_ids":["04_curriculum_008","01_admission_007"],"notes":"Chương trình Kỹ sư chuyên sâu đặc thù bậc 7."}
+{"question":"Chương trình đào tạo ngành Vi mạch bán dẫn của HaUI hướng tới trang bị những năng lực cốt lõi nào cho sinh viên?","expected_document_ids":["04_curriculum_007"],"notes":"Chương trình và ngưỡng đầu vào ngành Vi mạch bán dẫn."}
+
+//PHẦN 5//
+
+{"question":"Điều kiện để thí sinh nhận học bổng Mức 1 miễn 100% học phí toàn khóa tại Đại học Công nghiệp Hà Nội năm 2026 là gì?","expected_document_ids":["05_tuition_scholarship_001"],"expected_year":2026,"notes":"Tiêu chí học bổng Mức 1 toàn khóa năm 2026."}
+{"question":"Chính sách xét học bổng Mức 2 và Mức 3 dành cho tân sinh viên nhập học HaUI năm 2026 quy định mức điểm xét tuyển tối thiểu là bao nhiêu?","expected_document_ids":["05_tuition_scholarship_001"],"expected_year":2026,"notes":"Mốc điểm xét học bổng Mức 2 (25.00) và Mức 3 (24.00) năm 2026."}
+{"question":"Để duy trì học bổng đầu vào trong các học kỳ tiếp theo tại HaUI, sinh viên cần đáp ứng kết quả học tập và rèn luyện như thế nào?","expected_document_ids":["05_tuition_scholarship_001"],"notes":"Điều kiện duy trì học bổng: ĐTBCHK >= 2.5 và rèn luyện tốt."}
+{"question":"Học bổng khuyến học Nguyễn Thanh Bình của Đại học Công nghiệp Hà Nội dành cho những đối tượng sinh viên nào?","expected_document_ids":["05_tuition_scholarship_001"],"notes":"Đối tượng nhận học bổng Nguyễn Thanh Bình."}
+{"question":"Học bổng đầu vào của HaUI có được bảo lưu hoặc quy đổi thành tiền mặt nếu sinh viên tạm hoãn nhập học không?","expected_document_ids":["05_tuition_scholarship_001"],"notes":"Quy định không bảo lưu, không quy đổi tiền mặt."}
+{"question":"Học phí tại Trường Đại học Công nghiệp Hà Nội được tính như thế nào, thu theo niên chế hay theo tín chỉ?","expected_document_ids":["01_admission_002","05_tuition_scholarship_001"],"notes":"Cơ chế thu học phí theo số tín chỉ đăng ký."}
+{"question":"Sinh viên theo học các chương trình đào tạo bằng Tiếng Anh tại HaUI có cơ hội nhận những mức học bổng đầu vào nào?","expected_document_ids":["05_tuition_scholarship_001","04_curriculum_006"],"notes":"Học bổng các mức cho hệ đào tạo bằng Tiếng Anh."}
+
+//PHẦN 6//
+
+{"question":"Sau khi tốt nghiệp ngành Công nghệ đa phương tiện tại HaUI, người học có thể làm những công việc gì và ở môi trường nào?","expected_document_ids":["06_career_002","04_curriculum_002"],"notes":"Vị trí việc làm ngành Công nghệ đa phương tiện."}
+{"question":"Cơ hội việc làm và triển vọng nghề nghiệp của sinh viên ngành Thiết kế cơ khí và kiểu dáng công nghiệp HaUI sau khi ra trường là gì?","expected_document_ids":["06_career_004","04_curriculum_003"],"notes":"Vị trí việc làm ngành Thiết kế cơ khí và kiểu dáng CN."}
+{"question":"Sinh viên ngành Logistics và Quản lý chuỗi cung ứng của HaUI có thể ứng tuyển vào những vị trí công tác nào sau khi tốt nghiệp?","expected_document_ids":["06_career_003","04_curriculum_009"],"notes":"Vị trí việc làm khối ngành Logistics & Chuỗi cung ứng."}
+{"question":"Nhà trường tổ chức Ngày hội việc làm và liên kết với các doanh nghiệp như thế nào để tạo đầu ra nghề nghiệp cho sinh viên?","expected_document_ids":["06_career_001"],"notes":"Ngày hội việc làm và mạng lưới liên kết doanh nghiệp HaUI."}
+{"question":"Học phí và chính sách học bổng của Trường Đại học Bách Khoa Hà Nội năm 2026 như thế nào?","expected_document_ids":[],"notes":"Ngoài phạm vi HaUI; không được suy diễn."}
+{"question":"Trường Đại học Công nghiệp Hà Nội có cấp học bổng toàn phần du học thực tập ngoài Trái Đất (Sao Hỏa) cho sinh viên ngành Cơ khí không?","expected_document_ids":[],"notes":"Không có tài liệu phù hợp trong corpus; phòng chống ảo giác."}
+// ==============================================================================
+// PHẦN 10: CÂU HỎI TƯ VẤN TUYỂN SINH DÀNH CHO HỌC SINH LỚP 10 (grade_10)
+// Bao gồm: Thông tin tuyển sinh, định hướng ngành học, tổ hợp xét tuyển, học phí, học bổng
+// ==============================================================================
+
+{"_category":"grade_10","question":"Học sinh lớp 10 muốn tìm hiểu về HaUI thì cần tra cứu những thông tin tuyển sinh cơ bản nào?","expected_document_ids":["01_admission_001","14_about_haui_001"],"notes":"Câu hỏi định hướng tìm hiểu tuyển sinh dành cho học sinh lớp 10."}
+{"_category":"grade_10","question":"HaUI có những ngành đào tạo nào phù hợp với học sinh yêu thích công nghệ và kỹ thuật?","expected_document_ids":["07_career_orientation_001","04_curriculum_001"],"notes":"Câu hỏi định hướng chọn ngành học."}
+{"_category":"grade_10","question":"Học sinh lớp 10 nên tìm hiểu những phương thức xét tuyển nào của HaUI để chuẩn bị cho kỳ tuyển sinh sau này?","expected_document_ids":["01_admission_004","01_admission_001"],"notes":"Câu hỏi tìm hiểu phương thức tuyển sinh."}
+{"_category":"grade_10","question":"Làm thế nào để tra cứu tổ hợp môn hoặc yêu cầu môn học phù hợp với ngành em quan tâm tại HaUI?","expected_document_ids":["01_admission_004","04_curriculum_001"],"notes":"Câu hỏi tra cứu tổ hợp xét tuyển."}
+{"_category":"grade_10","question":"Nếu muốn đăng ký vào một ngành kỹ thuật tại HaUI sau khi tốt nghiệp THPT, từ lớp 10 em nên chú ý chuẩn bị những gì theo thông tin tuyển sinh chính thức?","expected_document_ids":["01_admission_001","09_training_regulations_001"],"expected_year":2026,"notes":"Câu hỏi định hướng chuẩn bị tuyển sinh."}
+{"_category":"grade_10","question":"Em có thể tra cứu thông tin học phí của các chương trình tại HaUI ở đâu và cần chú ý những thông tin nào?","expected_document_ids":["05_tuition_scholarship_003","13_training_systems_001"],"notes":"Câu hỏi tìm hiểu học phí."}
+{"_category":"grade_10","question":"HaUI có công bố những thông tin nào về học bổng hoặc hỗ trợ người học để học sinh lớp 10 tham khảo?","expected_document_ids":["05_tuition_scholarship_001","12_student_support_001"],"notes":"Câu hỏi tìm hiểu học bổng và hỗ trợ sinh viên."}
+{"_category":"grade_10","question":"Làm sao để phân biệt thông tin tuyển sinh HaUI chính thức với thông tin tham khảo trên các trang khác?","expected_document_ids":["01_admission_001","14_about_haui_001"],"notes":"Câu hỏi xác định nguồn thông tin tuyển sinh chính thức."}
+
+
+// ==============================================================================
+// PHẦN 11: CÂU HỎI TƯ VẤN TUYỂN SINH DÀNH CHO HỌC SINH LỚP 11 (grade_11)
+// Bao gồm: Lựa chọn ngành học, phương thức xét tuyển, điểm chuẩn, học bổng, định hướng nghề nghiệp
+// ==============================================================================
+
+{"_category":"grade_11","question":"Em học lớp 11 và đang cân nhắc một số ngành tại HaUI; cần đối chiếu những thông tin nào trước khi chọn ngành?","expected_document_ids":["13_training_systems_001","07_career_orientation_001","01_admission_001"],"notes":"Câu hỏi định hướng chọn ngành."}
+{"_category":"grade_11","question":"Các phương thức xét tuyển HaUI được công bố gồm những gì, và mỗi phương thức có thông tin điều kiện riêng nào cần đọc kỹ?","expected_document_ids":["01_admission_004","09_training_regulations_001"],"expected_year":2026,"notes":"Câu hỏi tìm hiểu phương thức và điều kiện xét tuyển."}
+{"_category":"grade_11","question":"Nếu em quan tâm ngành công nghệ thông tin, cần tra cứu ở đâu để biết tổ hợp xét tuyển được áp dụng trong năm tuyển sinh cụ thể?","expected_document_ids":["01_admission_004","07_career_orientation_006"],"expected_year":2026,"notes":"Câu hỏi tra cứu tổ hợp xét tuyển ngành Công nghệ thông tin."}
+{"_category":"grade_11","question":"Em muốn xem điểm chuẩn các năm trước của một ngành tại HaUI thì cần xác định những yếu tố nào để so sánh cho đúng?","expected_document_ids":["03_cutoff_scores_001","03_cutoff_scores_004"],"notes":"Câu hỏi tra cứu và so sánh điểm chuẩn."}
+{"_category":"grade_11","question":"Những điều kiện chung và điều kiện riêng nào có thể ảnh hưởng đến việc đăng ký xét tuyển vào HaUI?","expected_document_ids":["01_admission_001","09_training_regulations_001"],"expected_year":2026,"notes":"Câu hỏi tìm hiểu điều kiện xét tuyển."}
+{"_category":"grade_11","question":"Sinh viên HaUI có thể tìm hiểu thông tin học bổng và chính sách hỗ trợ tài chính ở đâu trước khi lựa chọn trường?","expected_document_ids":["05_tuition_scholarship_001","12_student_support_001"],"notes":"Câu hỏi tìm hiểu học bổng và hỗ trợ tài chính."}
+{"_category":"grade_11","question":"Nếu chưa biết mình phù hợp với ngành nào, em có thể tham khảo những thông tin định hướng nghề nghiệp nào của HaUI?","expected_document_ids":["07_career_orientation_001","13_training_systems_001"],"notes":"Câu hỏi định hướng nghề nghiệp."}
+{"_category":"grade_11","question":"Em cần theo dõi những mốc thời gian và thông báo nào để không bỏ lỡ đợt đăng ký xét tuyển vào HaUI?","expected_document_ids":["01_admission_001","08_enrollment_procedure_001"],"expected_year":2026,"notes":"Câu hỏi tìm hiểu thời gian và quy trình đăng ký."}
+
+
+// ==============================================================================
+// PHẦN 12: CÂU HỎI TƯ VẤN TUYỂN SINH DÀNH CHO HỌC SINH LỚP 12 (grade_12)
+// Bao gồm: Phương thức xét tuyển, điểm chuẩn, điều kiện xét tuyển, hồ sơ, học phí, học bổng, nhập học
+// ==============================================================================
+
+{"_category":"grade_12","question":"Năm tuyển sinh em dự định đăng ký, HaUI áp dụng những phương thức xét tuyển nào và tài liệu nào xác nhận thông tin đó?","expected_document_ids":["01_admission_004","01_admission_001"],"expected_year":2026,"notes":"Câu hỏi tuyển sinh dành cho học sinh lớp 12."}
+{"_category":"grade_12","question":"Tra cứu điểm chuẩn ngành em chọn trong năm gần nhất cần lọc theo những thông tin nào để không nhầm giữa các phương thức?","expected_document_ids":["03_cutoff_scores_001","03_cutoff_scores_004"],"notes":"Câu hỏi tra cứu điểm chuẩn."}
+{"_category":"grade_12","question":"Điều kiện đăng ký xét tuyển vào ngành em quan tâm tại HaUI trong năm tuyển sinh hiện tại là gì?","expected_document_ids":["01_admission_001","09_training_regulations_001"],"expected_year":2026,"notes":"Câu hỏi tìm hiểu điều kiện xét tuyển."}
+{"_category":"grade_12","question":"Với ngành em muốn đăng ký, tổ hợp xét tuyển và các môn tương ứng được công bố ở đâu?","expected_document_ids":["01_admission_004","04_curriculum_001"],"expected_year":2026,"notes":"Câu hỏi tra cứu tổ hợp xét tuyển."}
+{"_category":"grade_12","question":"Hồ sơ và thông tin thí sinh cần chuẩn bị khi đăng ký xét tuyển vào HaUI gồm những gì theo hướng dẫn chính thức?","expected_document_ids":["08_enrollment_procedure_001","08_enrollment_procedure_003"],"expected_year":2026,"notes":"Câu hỏi về hồ sơ đăng ký xét tuyển."}
+{"_category":"grade_12","question":"Em muốn biết học phí dự kiến khi theo học ngành đã chọn tại HaUI thì cần tra cứu thông tin nào?","expected_document_ids":["05_tuition_scholarship_003","13_training_systems_001"],"notes":"Câu hỏi tìm hiểu học phí."}
+{"_category":"grade_12","question":"Thí sinh có thể tìm thông tin về học bổng và các chính sách hỗ trợ sinh viên HaUI ở đâu?","expected_document_ids":["05_tuition_scholarship_001","12_student_support_001"],"notes":"Câu hỏi tìm hiểu học bổng và hỗ trợ sinh viên."}
+{"_category":"grade_12","question":"Sau khi đăng ký xét tuyển, thí sinh cần thực hiện những bước nào tiếp theo theo hướng dẫn nhập học của HaUI?","expected_document_ids":["08_enrollment_procedure_001","08_enrollment_procedure_003"],"expected_year":2026,"notes":"Câu hỏi về các bước sau đăng ký xét tuyển."}
